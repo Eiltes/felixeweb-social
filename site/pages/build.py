@@ -442,7 +442,6 @@ def cta(h, p, word='LAUNCH', label='Ready when you are'):
   <div class="row">
    <a class="btn btn-gold mag" href="{CAL}" target="_blank" rel="noopener">Book a free call <span class="arr">→</span></a>
    <a class="btn btn-ghost mag" href="/contact/">Send a message</a>
-   <a class="btn btn-ghost mag" href="{FIVERR}" target="_blank" rel="noopener">Hire us on Fiverr</a>
   </div>
   <div class="contact-line">Or email <a href="mailto:hello@felixeweb.com">hello@felixeweb.com</a></div>
  </div>
@@ -802,7 +801,7 @@ contact_body = phero(['Contact'], 'Let’s talk about your <em>project</em>.', '
    <a class="way gold rv" href="{CAL}" target="_blank" rel="noopener"><span class="ni">{ICONS['cal']}</span><span><b>Book a free 30-min call</b><small>Google Meet, Monday to Friday</small></span></a>
    <a class="way rv d1" href="mailto:hello@felixeweb.com"><span class="ni">{ICONS['mail']}</span><span><b>hello@felixeweb.com</b><small>Email us any time</small></span></a>
    <a class="way rv d2" href="{IG}" target="_blank" rel="noopener"><span class="ni">{ICONS['ig']}</span><span><b>@felixeweb</b><small>DM on Instagram</small></span></a>
-   <a class="way rv d3" href="{FIVERR}" target="_blank" rel="noopener"><span class="ni">{ICONS['star']}</span><span><b>Hire us on Fiverr</b><small>65+ client reviews</small></span></a>
+   <a class="way rv d3" href="{FIVERR}" target="_blank" rel="noopener"><span class="ni">{ICONS['star']}</span><span><b>65+ client reviews</b><small>Read them on Fiverr</small></span></a>
   </div>
  </div>
 </section>
