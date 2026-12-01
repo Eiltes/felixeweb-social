@@ -1,6 +1,6 @@
 {
-  "version": "1.9.1",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/6be9b7f3b83db45addedfa3e0c03871c270d5cca/crm/releases/felixeweb-crm-1.9.1.zip",
-  "sha256": "c1d5c0b75cc712740bb548fb5ad40a338a590c70951072f25a842f070965c2f9",
-  "notes": "Outreach now has an Instagram DMs tab, and the Scheduled tab shows a \"you send these\" DM section under the automatic emails, with Open Instagram, Copy DM, Download image and Mark DM sent. Spas with only an Instagram (no email) can now be loaded too; they are never emailed."
+  "version": "1.9.2",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/c498ec68ff3d4759179493c64e0ec5d76abf3959/crm/releases/felixeweb-crm-1.9.2.zip",
+  "sha256": "6c9882d66f0fac6729081e30131ba8de52b968800004edb1acec7c3f728207be",
+  "notes": "Send-time test: approved outreach emails are now spread across several send times in each spa's own time zone (8 AM, 10 AM, 2 PM and 8 PM, 5 a day each by default; change the times and counts in Settings, Outreach batches). A new Send-time test tab shows sent, replies and reply rate for each time and each day, so you can see which time works best. Also includes 1.9.1: an Instagram DMs section under Scheduled and an Instagram DMs tab with Open Instagram, Copy DM, Download image and Mark DM sent, plus Instagram-only spas that are never emailed."
 }
