@@ -1,6 +1,6 @@
 {
- "version": "1.8.5",
- "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/a5053fe7bcfbff1ac7248a3c2d0a6c6e431583cf/crm/releases/felixeweb-crm-1.8.5.zip",
- "sha256": "0f0252ce386b0cf9b980bfcf04dbf490b3cd855daac25bd8ac796bc2bbc34a31",
- "notes": "Homepage business schema now only on the homepage, faster loading screen, unused Hostinger subscription files no longer loaded on site pages."
+  "version": "1.9.0",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/3f45d7c55c382e1c4bd60afe959229d90c272e28/crm/releases/felixeweb-crm-1.9.0.zip",
+  "sha256": "0739e9e71e069225fd80e775ea179e5648c9afdee5a87fa2a6b8b6738a794030",
+  "notes": "New Outreach screen for daily med spa batches: each spa's mockup, email and Instagram DM wait for your approval, grouped by day. Approve a batch and the hub emails each spa at about 9 AM in its own time zone, a few minutes apart, up to a daily limit you set in Settings (default 20). Batches can be loaded by a [FW-HUB] email with the mockup images attached, or by the hub API."
 }
