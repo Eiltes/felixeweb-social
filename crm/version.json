@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/3f45d7c55c382e1c4bd60afe959229d90c272e28/crm/releases/felixeweb-crm-1.9.0.zip",
-  "sha256": "0739e9e71e069225fd80e775ea179e5648c9afdee5a87fa2a6b8b6738a794030",
-  "notes": "New Outreach screen for daily med spa batches: each spa's mockup, email and Instagram DM wait for your approval, grouped by day. Approve a batch and the hub emails each spa at about 9 AM in its own time zone, a few minutes apart, up to a daily limit you set in Settings (default 20). Batches can be loaded by a [FW-HUB] email with the mockup images attached, or by the hub API."
+  "version": "1.9.1",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/6be9b7f3b83db45addedfa3e0c03871c270d5cca/crm/releases/felixeweb-crm-1.9.1.zip",
+  "sha256": "c1d5c0b75cc712740bb548fb5ad40a338a590c70951072f25a842f070965c2f9",
+  "notes": "Outreach now has an Instagram DMs tab, and the Scheduled tab shows a \"you send these\" DM section under the automatic emails, with Open Instagram, Copy DM, Download image and Mark DM sent. Spas with only an Instagram (no email) can now be loaded too; they are never emailed."
 }
