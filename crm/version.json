@@ -1,6 +1,6 @@
 {
-  "version": "1.9.2",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/c498ec68ff3d4759179493c64e0ec5d76abf3959/crm/releases/felixeweb-crm-1.9.2.zip",
-  "sha256": "6c9882d66f0fac6729081e30131ba8de52b968800004edb1acec7c3f728207be",
-  "notes": "Send-time test: approved outreach emails are now spread across several send times in each spa's own time zone (8 AM, 10 AM, 2 PM and 8 PM, 5 a day each by default; change the times and counts in Settings, Outreach batches). A new Send-time test tab shows sent, replies and reply rate for each time and each day, so you can see which time works best. Also includes 1.9.1: an Instagram DMs section under Scheduled and an Instagram DMs tab with Open Instagram, Copy DM, Download image and Mark DM sent, plus Instagram-only spas that are never emailed."
+  "version": "1.9.3",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/c838c863da0566a8c8e94250edfef33128c256a3/crm/releases/felixeweb-crm-1.9.3.zip",
+  "sha256": "a4c00bf531e29c8af15194083990a4417bb03dfbac594a828cd45353eb2ffebd",
+  "notes": "Stops email security filters from faking results: the unsubscribe link now asks \"Unsubscribe me?\" before it acts (Gmail and Apple one-click unsubscribe still work), and link clicks in the first 2 minutes after sending are counted as bots, not people. The send-time test now groups each email by its planned send time, so late sends no longer show up as extra times."
 }
