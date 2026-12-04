@@ -1,6 +1,6 @@
 {
-  "version": "1.9.3",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/c838c863da0566a8c8e94250edfef33128c256a3/crm/releases/felixeweb-crm-1.9.3.zip",
-  "sha256": "a4c00bf531e29c8af15194083990a4417bb03dfbac594a828cd45353eb2ffebd",
-  "notes": "Stops email security filters from faking results: the unsubscribe link now asks \"Unsubscribe me?\" before it acts (Gmail and Apple one-click unsubscribe still work), and link clicks in the first 2 minutes after sending are counted as bots, not people. The send-time test now groups each email by its planned send time, so late sends no longer show up as extra times."
+  "version": "1.9.4",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/53e8d0f5bc986185d9a633960bce26ad8736eeb9/crm/releases/felixeweb-crm-1.9.4.zip",
+  "sha256": "3a8dd950d26f1bcc1ca43152013fea3ad52b1861ca4d0b9437202f2b02c5c029",
+  "notes": "Outreach follow-ups: every spa that does not answer now gets 2 short follow-ups in the same email thread (3 and 7 days later) at one of your send times in their time zone; a reply, unsubscribe or bounce cancels the rest, and follow-ups share the daily limit with new emails. New Follow-ups tab shows replies by step. Outreach emails now go out as plain text with no tracking pixel or tracked links, which lands in the main inbox more often. Also includes 1.9.3: bot-proof unsubscribe and clicks, and the send-time test grouped by planned time."
 }
