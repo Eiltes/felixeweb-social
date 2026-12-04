@@ -1,6 +1,6 @@
 {
-  "version": "1.9.5",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/d12313924a8844b269b0088c2eb944552366e7ac/crm/releases/felixeweb-crm-1.9.5.zip",
-  "sha256": "a7af8bac9c8a15e09d0d59b307285e03d58d6a71ae71763a308fd4948f8290bb",
-  "notes": "Outreach runs on its own: new batches are approved automatically 60 minutes after the daily scout loads them (skip any spa in the Waiting tab before then; you get an email listing what was approved; turn it off in Settings, Outreach batches). Spas already emailed in the last 14 days get their follow-ups booked on install. Also includes 1.9.4 (follow-ups in the same thread, plain-text sending, Follow-ups tab) and 1.9.3 (bot-proof unsubscribe and clicks)."
+  "version": "1.10.0",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/919fb78634644ce13a2858c56812e525e8c157cd/crm/releases/felixeweb-crm-1.10.0.zip",
+  "sha256": "038f0a06e4bc7e32bd944457f2f0c571bcdef6c4b9156f1a5f1d037a2d994014",
+  "notes": "App outreach gets its own address: batches marked as app outreach now send from info@felixeweb.com (connect it in Settings \u2192 Outreach batches \u2192 App outreach mailbox), with their own send times, signature and follow-ups, and replies to info@ show in the hub. Both addresses together never send more than the domain limit (50 a day by default), so felixeweb.com stays out of spam. The Outreach page can show Website, App or both."
 }
