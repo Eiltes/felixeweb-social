@@ -1,6 +1,6 @@
 {
-  "version": "1.9.4",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/53e8d0f5bc986185d9a633960bce26ad8736eeb9/crm/releases/felixeweb-crm-1.9.4.zip",
-  "sha256": "3a8dd950d26f1bcc1ca43152013fea3ad52b1861ca4d0b9437202f2b02c5c029",
-  "notes": "Outreach follow-ups: every spa that does not answer now gets 2 short follow-ups in the same email thread (3 and 7 days later) at one of your send times in their time zone; a reply, unsubscribe or bounce cancels the rest, and follow-ups share the daily limit with new emails. New Follow-ups tab shows replies by step. Outreach emails now go out as plain text with no tracking pixel or tracked links, which lands in the main inbox more often. Also includes 1.9.3: bot-proof unsubscribe and clicks, and the send-time test grouped by planned time."
+  "version": "1.9.5",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/d12313924a8844b269b0088c2eb944552366e7ac/crm/releases/felixeweb-crm-1.9.5.zip",
+  "sha256": "a7af8bac9c8a15e09d0d59b307285e03d58d6a71ae71763a308fd4948f8290bb",
+  "notes": "Outreach runs on its own: new batches are approved automatically 60 minutes after the daily scout loads them (skip any spa in the Waiting tab before then; you get an email listing what was approved; turn it off in Settings, Outreach batches). Spas already emailed in the last 14 days get their follow-ups booked on install. Also includes 1.9.4 (follow-ups in the same thread, plain-text sending, Follow-ups tab) and 1.9.3 (bot-proof unsubscribe and clicks)."
 }
