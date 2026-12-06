@@ -1,6 +1,6 @@
 {
-  "version": "1.10.4",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/515c2b89cb327c19f887abd4f3a265e09f57cb0f/crm/releases/felixeweb-crm-1.10.4.zip",
-  "sha256": "f9686252037566f19b05617267bc283c61d81405419277e3bb1ce8a5ec583d6f",
-  "notes": "Instagram DMs are removed: outreach is email only. Leads you already have can now get new follow-ups written from research on their own business, in the same email thread. Older CRM contacts (like peptide stores) can get a fresh researched email."
+  "version": "1.10.5",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/c0f007a074ece644bfafbf6f800821a44249d667/crm/releases/felixeweb-crm-1.10.5.zip",
+  "sha256": "32e97f278a4763ec89d7e6b31446291418ac0d6b63aede2b1b4d39c6b6ba89b7",
+  "notes": "New Jobs page: remote jobs found for you each morning, each with an Apply button, why you fit and what to stress. Upload your resume once and download it from the top of the page for every application. Also includes 1.10.4: Instagram DMs removed, researched follow-ups for your existing leads."
 }
