@@ -1,6 +1,6 @@
 {
-  "version": "1.10.0",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/919fb78634644ce13a2858c56812e525e8c157cd/crm/releases/felixeweb-crm-1.10.0.zip",
-  "sha256": "038f0a06e4bc7e32bd944457f2f0c571bcdef6c4b9156f1a5f1d037a2d994014",
-  "notes": "App outreach gets its own address: batches marked as app outreach now send from info@felixeweb.com (connect it in Settings \u2192 Outreach batches \u2192 App outreach mailbox), with their own send times, signature and follow-ups, and replies to info@ show in the hub. Both addresses together never send more than the domain limit (50 a day by default), so felixeweb.com stays out of spam. The Outreach page can show Website, App or both."
+  "version": "1.10.1",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/941eb6554d8597953b000a1eaa141070998b0381/crm/releases/felixeweb-crm-1.10.1.zip",
+  "sha256": "43f570805f3f3d0d7d70aeae747783274a0f0ce398f38a65603a9d66e74a324f",
+  "notes": "Outreach emails now greet people naturally: the owner's first name, \"Dr. Lastname\" for doctors, or the spa's short name plus \"team\" when no name is known (for example \"Hi Saint Louis team,\" instead of \"Hi The Saint Louis Med Spa,\"). Applies to first emails and follow-ups. Everything from 1.10.0 is kept."
 }
