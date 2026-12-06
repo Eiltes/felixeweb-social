@@ -1,6 +1,6 @@
 {
-  "version": "1.10.2",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/b01c48b0a3c2cad2d6e45c938c58e4c2effab26d/crm/releases/felixeweb-crm-1.10.2.zip",
-  "sha256": "1a266415f5bd0ce12a9f8cd2830ce8bf747dea72bcf2bea06df8683191da8042",
-  "notes": "Each spa can now get its own follow-up emails, written from research on that spa, instead of the standard ones. The research behind each email shows on the spa's card under Outreach. Also includes 1.10.1 (natural greetings)."
+  "version": "1.10.3",
+  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/22616d47c9da269e335be18cb38040070bf3fbdd/crm/releases/felixeweb-crm-1.10.3.zip",
+  "sha256": "97de63af32da47dbd1f25f4638a5a7f633bfc7bf9deaa1b5db43d70ff5458466",
+  "notes": "Each spa can now get its own follow-up emails, written from research on that spa, instead of the standard ones. The research behind each email shows on the spa's card under Outreach. Includes natural greetings from 1.10.1."
 }
