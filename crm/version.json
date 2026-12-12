@@ -1,6 +1,6 @@
 {
-  "version": "1.10.5",
-  "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/c0f007a074ece644bfafbf6f800821a44249d667/crm/releases/felixeweb-crm-1.10.5.zip",
-  "sha256": "32e97f278a4763ec89d7e6b31446291418ac0d6b63aede2b1b4d39c6b6ba89b7",
-  "notes": "New Jobs page: remote jobs found for you each morning, each with an Apply button, why you fit and what to stress. Upload your resume once and download it from the top of the page for every application. Also includes 1.10.4: Instagram DMs removed, researched follow-ups for your existing leads."
+ "version": "1.10.6",
+ "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/08bf6fe42594f4772278fb26f58523f7da4d2481/crm/releases/felixeweb-crm-1.10.6.zip",
+ "sha256": "b6464e3da42b84ab02cc4f645428331bd44875779ef1444dab145d69593148d7",
+ "notes": "Christmas: a Santa hat on the FW logo in the header, footer, loading coin and sign-in screens, shown from 1 December to 6 January and removed automatically after."
 }
