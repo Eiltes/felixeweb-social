@@ -1,6 +1,6 @@
 {
- "version": "1.10.6",
- "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/08bf6fe42594f4772278fb26f58523f7da4d2481/crm/releases/felixeweb-crm-1.10.6.zip",
- "sha256": "b6464e3da42b84ab02cc4f645428331bd44875779ef1444dab145d69593148d7",
- "notes": "Christmas: a Santa hat on the FW logo in the header, footer, loading coin and sign-in screens, shown from 1 December to 6 January and removed automatically after."
+ "version": "1.10.7",
+ "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/fe0a5b89be483b4f05d834fe7b7e487d540f9848/crm/releases/felixeweb-crm-1.10.7.zip",
+ "sha256": "4b308cab8448a964992aeeb4ac9a89cbe9b708193f82100c35a85bbc66c03b7c",
+ "notes": "New Engage page: questions from Quora, Reddit and forums that your blog posts answer, each with a ready reply. Edit, Copy & open, paste, then mark Posted."
 }
