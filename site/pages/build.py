@@ -248,6 +248,25 @@ EXTRA_CSS = r'''
 @media (max-width:1100px){.wwd a,.wwd a.big{grid-column:span 3}.vals{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid .fi:nth-child(3n){border-right:1px solid var(--line)}.fgrid .fi:nth-child(2n){border-right:0}}
 @media (max-width:900px){.phero-grid,.split,.contact-grid{grid-template-columns:1fr}.vis{aspect-ratio:4/3}.split .vis{order:-1}}
 @media (max-width:640px){.wwd{grid-template-columns:1fr}.wwd a,.wwd a.big{grid-column:auto;min-height:0}.fgrid,.fgrid.two{grid-template-columns:1fr}.fi{border-right:0!important}.vals{grid-template-columns:1fr}.form{grid-template-columns:1fr}.phero h1{font-size:clamp(40px,11.5vw,60px)}#mobile-menu .subs{grid-template-columns:1fr;padding-left:20px}.v-phone{width:52%}}
+/* ===== tools we use (affiliate) ===== */
+.tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.tool{position:relative;display:flex;flex-direction:column;gap:16px;padding:clamp(28px,3.4vw,44px);border-radius:24px;background:var(--char);border:1px solid var(--line);overflow:hidden;transition:border-color .4s,transform .4s}
+.tool:hover{border-color:var(--bronze);transform:translateY(-4px)}
+.tool .cat{font-size:12px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--gold)}
+.tool h3{font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-1px;line-height:1.05}
+.tool .best{font-size:15px;color:var(--ivory)}.tool .best b{color:var(--gold);font-weight:700}
+.tool p{color:var(--soft);font-size:16px;line-height:1.6}
+.tool .ticks{margin:4px 0 8px}
+.tool .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto}
+.aff-note{margin-top:22px;font-size:13px;color:var(--muted);line-height:1.6}
+.tnote{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:clamp(24px,3vw,36px);border-radius:22px;background:var(--char);border:1px solid var(--line)}
+.tnote .label{margin-bottom:8px}
+.tnote h3{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.5px;line-height:1.2}
+.tnote p{color:var(--soft);font-size:15px;margin-top:8px;max-width:620px}
+.tnote .acts{display:flex;gap:12px;flex-wrap:wrap}
+.tnote small{display:block;width:100%;font-size:12px;color:var(--muted)}
+@media (max-width:900px){.tools-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.tool .acts .btn,.tnote .acts .btn{width:100%;justify-content:center}.tnote .acts{width:100%}}
 '''
 
 ICONS = {
@@ -317,7 +336,7 @@ FOOTER = f'''<footer>
    <div><a href="/" class="brand"><div class="fw">F<span>W</span></div><b>FELIXE<span>WEB</span></b></a><p>A web and video studio founded by Felix. Stores that sell, live in 7–10 days, plus apps, 2D &amp; 3D AI video, book formatting and AI automation.</p></div>
    <div class="fcols">
     <div><h5>SERVICES</h5><ul>{''.join(f'<li><a href="/{s}/">{t}</a></li>' for s,t,d,i in SERVICES)}<li><a href="/services/">All prices</a></li></ul></div>
-    <div><h5>STUDIO</h5><ul><li><a href="/work/">Work</a></li><li><a href="/about/">About &amp; team</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/#faq">FAQ</a></li></ul></div>
+    <div><h5>STUDIO</h5><ul><li><a href="/work/">Work</a></li><li><a href="/about/">About &amp; team</a></li><li><a href="/blog/">Blog</a></li><li><a href="/tools/">Tools we use</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/#faq">FAQ</a></li></ul></div>
     <div><h5>FOLLOW</h5><ul><li><a href="{IG}" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.threads.com/@felixeweb" target="_blank" rel="noopener">Threads</a></li><li><a href="https://www.behance.net/felixeweb" target="_blank" rel="noopener">Behance</a></li><li><a href="{FIVERR}" target="_blank" rel="noopener">Fiverr (65+ reviews)</a></li></ul></div>
     <div><h5>CONTACT</h5><ul><li><a href="mailto:hello@felixeweb.com">hello@felixeweb.com</a></li><li><a href="{CAL}" target="_blank" rel="noopener">Book a free call</a></li><li><a href="/contact/">Start a project</a></li></ul></div>
    </div>
@@ -497,6 +516,16 @@ def faq_schema(items):
 
 pages = {}
 
+
+AFF_NOTE = 'Some links on this page are affiliate links: if you sign up through them we may earn a commission, at no extra cost to you.'
+def tool_note(label, h, p, go, btn):
+    return (f'<section style="padding-top:0"><div class="wrap"><div class="tnote rv">'
+            f'<div><div class="label">{label}</div><h3>{h}</h3><p>{p}</p></div>'
+            f'<div class="acts"><a class="btn btn-gold mag" href="/go/{go}/" target="_blank" rel="sponsored nofollow noopener">{btn} <span class="arr">→</span></a>'
+            f'<a class="btn btn-ghost mag" href="/tools/">Tools we use</a></div>'
+            f'<small>Affiliate link: we may earn a commission at no extra cost to you.</small>'
+            f'</div></div></section>\n')
+
 # ---------------- HOME ----------------
 hero_i = BASE.index('<section class="hero">'); hero_j = BASE.index('</section>', hero_i) + 10
 hero = BASE[hero_i:hero_j].replace('href="#work">See our work', 'href="/work/">See our work').replace('href="#work" aria-label="Scroll to work"', 'href="#what" aria-label="Scroll to services"')
@@ -595,7 +624,7 @@ web_body = phero(['<a href="/services/">Services</a>', 'Websites &amp; stores'],
   </div>
  </div>
 </section>
-''' + CASE + PROCESS + f'''
+''' + tool_note('Hosting we recommend', 'Your store needs a <em>fast</em> home.', 'We recommend Hostinger for WordPress and WooCommerce sites: quick to set up, with free SSL and LiteSpeed caching. felixeweb.com runs on it too.', 'hostinger', 'Get Hostinger') + CASE + PROCESS + f'''
 <section style="padding-top:0">
  <div class="wrap">
   {head('Recent stores', 'See them <em>live</em>.')}
@@ -748,7 +777,7 @@ auto_body = phero(['<a href="/services/">Services</a>', 'AI automation'], 'Let t
   {steps([('STEP 1','Map','We list the tasks you repeat every week.'),('STEP 2','Plan','Pick what to automate first and agree a fixed quote.'),('STEP 3','Build','Connect the tools and set up the workflow.'),('STEP 4','Test','Run real examples end to end and fix the edges.'),('STEP 5','Handover','A short guide and support while it settles in.')])}
  </div>
 </section>
-''' + faqs(auto_faq) + '\n' + cta('What would you <em>automate</em> first?', 'Book a free 30-minute call. We’ll find the tasks worth automating and show you how.', 'FLOW')
+''' + tool_note('All-in-one CRM', 'Want everything in <em>one</em> place?', 'GoHighLevel puts your CRM, funnels, email and SMS, booking calendar and automations in one platform. Sign up through our link and we can set it up and automate it for you.', 'gohighlevel', 'Try GoHighLevel') + faqs(auto_faq) + '\n' + cta('What would you <em>automate</em> first?', 'Book a free 30-minute call. We’ll find the tasks worth automating and show you how.', 'FLOW')
 pages['ai-automation'] = page('AI automation', 'ai-automation', auto_body, [ORG, faq_schema(auto_faq)])
 
 # ---------------- WORK ----------------
@@ -807,6 +836,30 @@ contact_body = phero(['Contact'], 'Let’s talk about your <em>project</em>.', '
 </section>
 ''' + faqs(contact_faq, 'Questions, <em>answered</em>.')
 pages['contact'] = page('Contact', 'contact', contact_body, [ORG, faq_schema(contact_faq)])
+
+# ---------------- TOOLS WE USE ----------------
+tools_faq = [
+ ('Do I have to use Hostinger for my website?', 'No. We build on any good WordPress host. If you don’t have hosting yet, Hostinger is the one we recommend, and we can set it up for you.'),
+ ('Do you earn money if I sign up through your links?', 'Yes. Some links on this page are affiliate links, so we may earn a commission. You pay the same price, and we only list tools we would recommend anyway.'),
+ ('Can you set up GoHighLevel for my business?', 'Yes. We can set up your CRM, pipelines, forms, booking calendar and follow-up automations. It is quoted per project after a free call.'),
+ ('Can you move my existing website to Hostinger?', 'Yes. We can move your WordPress site, keep your content and SEO, and point your domain to the new host.'),
+]
+def tool_card(cat, name, best, p, ticks, go, btn, d=''):
+    tl = ''.join(f'<li>{t}</li>' for t in ticks)
+    return (f'<div class="tool rv{d}"><div class="cat">{cat}</div><h3>{name}</h3><div class="best"><b>Best for:</b> {best}</div><p>{p}</p>'
+            f'<ul class="ticks">{tl}</ul><div class="acts"><a class="btn btn-gold mag" href="/go/{go}/" target="_blank" rel="sponsored nofollow noopener">{btn} <span class="arr">→</span></a>'
+            f'<a class="btn btn-ghost mag" href="{CAL}" target="_blank" rel="noopener">Help me set it up</a></div></div>')
+tools_body = (phero(['Tools we use'], 'Tools we <em>use</em> and recommend.', 'The hosting and software we trust for client websites and automations. Pick the one that fits, or book a free call and we’ll set it up for you.', 'TOOLS',
+                    ctas='<a class="btn btn-gold mag" href="#tools">See the tools <span class="arr">→</span></a><a class="btn btn-ghost mag" href="/contact/">Start a project</a>')
+  + '<section id="tools"><div class="wrap">'
+  + head('Recommended', 'Two tools we <em>trust</em>.', 'Only what we would set up for our own clients.')
+  + '<div class="tools-grid">'
+  + tool_card('Web hosting', 'Hostinger', 'WordPress websites and WooCommerce stores', 'Fast, simple WordPress hosting that is easy to manage. It is what we recommend to clients who need hosting, and felixeweb.com runs on it.', ['One-click WordPress setup', 'Free SSL certificate', 'LiteSpeed caching for speed', 'Easy domain and email setup'], 'hostinger', 'Get Hostinger')
+  + tool_card('CRM &amp; automation', 'GoHighLevel', 'Service businesses that want leads, follow-ups and bookings in one place', 'An all-in-one platform for your CRM, funnels, email and SMS, booking calendar and automations, so you can replace several separate tools.', ['CRM and sales pipelines', 'Funnels and landing pages', 'Email, SMS and missed-call text-back', 'Booking calendars and reminders'], 'gohighlevel', 'Try GoHighLevel', ' d1')
+  + '</div><p class="aff-note rv">' + AFF_NOTE + '</p></div></section>\n'
+  + faqs(tools_faq) + '\n'
+  + cta('Want it set up <em>for you</em>?', 'Book a free 30-minute call. We’ll pick the right setup and handle the technical part, from hosting to automations.', 'SETUP'))
+pages['tools'] = page('Tools we use', 'tools', tools_body, [ORG, faq_schema(tools_faq)])
 
 os.makedirs('out', exist_ok=True)
 for k, v in pages.items():

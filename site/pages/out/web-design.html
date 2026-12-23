@@ -625,6 +625,25 @@ body.admin-bar header#top{top:32px}
 @media (max-width:1100px){.wwd a,.wwd a.big{grid-column:span 3}.vals{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid .fi:nth-child(3n){border-right:1px solid var(--line)}.fgrid .fi:nth-child(2n){border-right:0}}
 @media (max-width:900px){.phero-grid,.split,.contact-grid{grid-template-columns:1fr}.vis{aspect-ratio:4/3}.split .vis{order:-1}}
 @media (max-width:640px){.wwd{grid-template-columns:1fr}.wwd a,.wwd a.big{grid-column:auto;min-height:0}.fgrid,.fgrid.two{grid-template-columns:1fr}.fi{border-right:0!important}.vals{grid-template-columns:1fr}.form{grid-template-columns:1fr}.phero h1{font-size:clamp(40px,11.5vw,60px)}#mobile-menu .subs{grid-template-columns:1fr;padding-left:20px}.v-phone{width:52%}}
+/* ===== tools we use (affiliate) ===== */
+.tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.tool{position:relative;display:flex;flex-direction:column;gap:16px;padding:clamp(28px,3.4vw,44px);border-radius:24px;background:var(--char);border:1px solid var(--line);overflow:hidden;transition:border-color .4s,transform .4s}
+.tool:hover{border-color:var(--bronze);transform:translateY(-4px)}
+.tool .cat{font-size:12px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--gold)}
+.tool h3{font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-1px;line-height:1.05}
+.tool .best{font-size:15px;color:var(--ivory)}.tool .best b{color:var(--gold);font-weight:700}
+.tool p{color:var(--soft);font-size:16px;line-height:1.6}
+.tool .ticks{margin:4px 0 8px}
+.tool .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto}
+.aff-note{margin-top:22px;font-size:13px;color:var(--muted);line-height:1.6}
+.tnote{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:clamp(24px,3vw,36px);border-radius:22px;background:var(--char);border:1px solid var(--line)}
+.tnote .label{margin-bottom:8px}
+.tnote h3{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.5px;line-height:1.2}
+.tnote p{color:var(--soft);font-size:15px;margin-top:8px;max-width:620px}
+.tnote .acts{display:flex;gap:12px;flex-wrap:wrap}
+.tnote small{display:block;width:100%;font-size:12px;color:var(--muted)}
+@media (max-width:900px){.tools-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.tool .acts .btn,.tnote .acts .btn{width:100%;justify-content:center}.tnote .acts{width:100%}}
 </style>
 <div id="loader" aria-hidden="true"><div class="coin"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b class="cf">F<span>W</span></b><b class="cf cb">F<span>W</span></b></div></div>
 <div id="cur" aria-hidden="true"></div>
@@ -689,6 +708,7 @@ body.admin-bar header#top{top:32px}
   </div>
  </div>
 </section>
+<section style="padding-top:0"><div class="wrap"><div class="tnote rv"><div><div class="label">Hosting we recommend</div><h3>Your store needs a <em>fast</em> home.</h3><p>We recommend Hostinger for WordPress and WooCommerce sites: quick to set up, with free SSL and LiteSpeed caching. felixeweb.com runs on it too.</p></div><div class="acts"><a class="btn btn-gold mag" href="/go/hostinger/" target="_blank" rel="sponsored nofollow noopener">Get Hostinger <span class="arr">→</span></a><a class="btn btn-ghost mag" href="/tools/">Tools we use</a></div><small>Affiliate link: we may earn a commission at no extra cost to you.</small></div></div></section>
 <section id="case-study" aria-label="Case study: manual-payment checkout for a peptide store" style="padding-top:0">
  <div class="wrap">
   <div class="sec-head">
@@ -781,7 +801,7 @@ body.admin-bar header#top{top:32px}
    <div><a href="/" class="brand"><div class="fw">F<span>W</span></div><b>FELIXE<span>WEB</span></b></a><p>A web and video studio founded by Felix. Stores that sell, live in 7–10 days, plus apps, 2D &amp; 3D AI video, book formatting and AI automation.</p></div>
    <div class="fcols">
     <div><h5>SERVICES</h5><ul><li><a href="/web-design/">Websites &amp; stores</a></li><li><a href="/app-development/">Apps &amp; digital products</a></li><li><a href="/video/">2D &amp; 3D AI video</a></li><li><a href="/book-formatting/">Book formatting</a></li><li><a href="/ai-automation/">AI automation</a></li><li><a href="/services/">All prices</a></li></ul></div>
-    <div><h5>STUDIO</h5><ul><li><a href="/work/">Work</a></li><li><a href="/about/">About &amp; team</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/#faq">FAQ</a></li></ul></div>
+    <div><h5>STUDIO</h5><ul><li><a href="/work/">Work</a></li><li><a href="/about/">About &amp; team</a></li><li><a href="/blog/">Blog</a></li><li><a href="/tools/">Tools we use</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/#faq">FAQ</a></li></ul></div>
     <div><h5>FOLLOW</h5><ul><li><a href="https://www.instagram.com/felixeweb/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.threads.com/@felixeweb" target="_blank" rel="noopener">Threads</a></li><li><a href="https://www.behance.net/felixeweb" target="_blank" rel="noopener">Behance</a></li><li><a href="https://www.fiverr.com/s/odWybEX" target="_blank" rel="noopener">Fiverr (65+ reviews)</a></li></ul></div>
     <div><h5>CONTACT</h5><ul><li><a href="mailto:hello@felixeweb.com">hello@felixeweb.com</a></li><li><a href="https://calendar.app.google/zokGimp6miS6uLni7" target="_blank" rel="noopener">Book a free call</a></li><li><a href="/contact/">Start a project</a></li></ul></div>
    </div>
