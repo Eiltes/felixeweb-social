@@ -1,6 +1,6 @@
 {
- "version": "1.10.8",
- "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/f735cc063c67e33151439f3a7315c6d5671f7207/crm/releases/felixeweb-crm-1.10.8.zip",
- "sha256": "4a1f70f400c2f42e96798b9c63521db3c31e10f3f72449c1ab573ea1530c8b79",
- "notes": "Falling snow on the website from 1 December to 6 January, then it switches off by itself."
+ "version": "1.10.9",
+ "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/be7dd2f3ac5d74edf626f6178b7809b395a87fce/crm/releases/felixeweb-crm-1.10.9.zip",
+ "sha256": "0f9fabc33f0f95772c87f7211e2a8b898d3f25d93e011dbe14c14628ee210c0d",
+ "notes": "Styles for the new Tools we use page and the Hostinger/GoHighLevel notes; Tools link in the footer of blog pages."
 }
