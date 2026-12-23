@@ -1,6 +1,6 @@
 {
- "version": "1.10.7",
- "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/fe0a5b89be483b4f05d834fe7b7e487d540f9848/crm/releases/felixeweb-crm-1.10.7.zip",
- "sha256": "4b308cab8448a964992aeeb4ac9a89cbe9b708193f82100c35a85bbc66c03b7c",
- "notes": "New Engage page: questions from Quora, Reddit and forums that your blog posts answer, each with a ready reply. Edit, Copy & open, paste, then mark Posted."
+ "version": "1.10.8",
+ "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/f735cc063c67e33151439f3a7315c6d5671f7207/crm/releases/felixeweb-crm-1.10.8.zip",
+ "sha256": "4a1f70f400c2f42e96798b9c63521db3c31e10f3f72449c1ab573ea1530c8b79",
+ "notes": "Falling snow on the website from 1 December to 6 January, then it switches off by itself."
 }
