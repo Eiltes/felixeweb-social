@@ -1,6 +1,6 @@
 {
- "version": "1.10.10",
- "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/62acbf46666bec83e3d01ba70cb4561d7f6493ca/crm/releases/felixeweb-crm-1.10.10.zip",
- "sha256": "b3a75a5bb50e2adf09821761d58ca0434e39efeae3c5643a182706bc247a4544",
- "notes": "A one-time 'Welcome to 2027' animation with gold fireworks, shown to each visitor from 1 to 7 January."
+ "version": "1.10.11",
+ "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/7f44301eeee419d2561bc5acf6c18fc7761cc27b/crm/releases/felixeweb-crm-1.10.11.zip",
+ "sha256": "465ae9f8809224ac506ed1ce861dffab16be2c3754291dc305148d81e67c4345",
+ "notes": "Blog SEO fixes: one meta description per post, alt text on images, RSS feeds kept out of Google."
 }
