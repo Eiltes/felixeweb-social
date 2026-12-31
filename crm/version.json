@@ -1,6 +1,6 @@
 {
- "version": "1.10.11",
- "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/7f44301eeee419d2561bc5acf6c18fc7761cc27b/crm/releases/felixeweb-crm-1.10.11.zip",
- "sha256": "465ae9f8809224ac506ed1ce861dffab16be2c3754291dc305148d81e67c4345",
- "notes": "Blog SEO fixes: one meta description per post, alt text on images, RSS feeds kept out of Google."
+ "version": "1.10.12",
+ "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/1fc9ff16f4e6f509a4f4f32adaeac3164398ccee/crm/releases/felixeweb-crm-1.10.12.zip",
+ "sha256": "f6fb303764051517d4592617356dd0a035233ac325a9d80cfbb9163a97aabe79",
+ "notes": "Homepage schema links your Medium and Quora profiles; niche pages linked in the blog footer."
 }
