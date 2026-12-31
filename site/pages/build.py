@@ -335,9 +335,9 @@ FOOTER = f'''<footer>
   <div class="foot">
    <div><a href="/" class="brand"><div class="fw">F<span>W</span></div><b>FELIXE<span>WEB</span></b></a><p>A web and video studio founded by Felix. Stores that sell, live in 7–10 days, plus apps, 2D &amp; 3D AI video, book formatting and AI automation.</p></div>
    <div class="fcols">
-    <div><h5>SERVICES</h5><ul>{''.join(f'<li><a href="/{s}/">{t}</a></li>' for s,t,d,i in SERVICES)}<li><a href="/services/">All prices</a></li></ul></div>
+    <div><h5>SERVICES</h5><ul>{''.join(f'<li><a href="/{s}/">{t}</a></li>' for s,t,d,i in SERVICES)}<li><a href="/peptide-store-websites/">Peptide store websites</a></li><li><a href="/med-spa-websites/">Med spa websites</a></li><li><a href="/services/">All prices</a></li></ul></div>
     <div><h5>STUDIO</h5><ul><li><a href="/work/">Work</a></li><li><a href="/about/">About &amp; team</a></li><li><a href="/blog/">Blog</a></li><li><a href="/tools/">Tools we use</a></li><li><a href="/contact/">Contact</a></li><li><a href="/contact/#faq">FAQ</a></li></ul></div>
-    <div><h5>FOLLOW</h5><ul><li><a href="{IG}" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.threads.com/@felixeweb" target="_blank" rel="noopener">Threads</a></li><li><a href="https://www.behance.net/felixeweb" target="_blank" rel="noopener">Behance</a></li><li><a href="{FIVERR}" target="_blank" rel="noopener">Fiverr (65+ reviews)</a></li></ul></div>
+    <div><h5>FOLLOW</h5><ul><li><a href="{IG}" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.threads.com/@felixeweb" target="_blank" rel="noopener">Threads</a></li><li><a href="https://www.behance.net/felixeweb" target="_blank" rel="noopener">Behance</a></li><li><a href="https://medium.com/@felixeweb" target="_blank" rel="noopener">Medium</a></li><li><a href="https://www.quora.com/profile/Felix-O-46" target="_blank" rel="noopener">Quora</a></li><li><a href="{FIVERR}" target="_blank" rel="noopener">Fiverr (65+ reviews)</a></li></ul></div>
     <div><h5>CONTACT</h5><ul><li><a href="mailto:hello@felixeweb.com">hello@felixeweb.com</a></li><li><a href="{CAL}" target="_blank" rel="noopener">Book a free call</a></li><li><a href="/contact/">Start a project</a></li></ul></div>
    </div>
   </div>
@@ -509,7 +509,7 @@ def wwd():
         out += f'<a class="rv d{i%3}{" "+cls if cls else ""}" href="/{slug}/"><span class="ic">{ICONS[ic]}</span><h3>{t}</h3><p>{p}</p><div class="from"><span>{lab}<br><b>{price}</b></span><span class="go" aria-hidden="true">↗</span></div></a>'
     return out + '</div>'
 
-ORG = {"@context":"https://schema.org","@type":"ProfessionalService","name":"FelixeWeb","url":"https://felixeweb.com/","email":"hello@felixeweb.com","founder":{"@type":"Person","name":"Felix"},"description":"A web and video studio: WordPress and WooCommerce stores in 7–10 days, apps, 2D and 3D AI video, book formatting and AI automation.","sameAs":["https://www.instagram.com/felixeweb/","https://www.behance.net/felixeweb","https://www.threads.com/@felixeweb"],"areaServed":"Worldwide"}
+ORG = {"@context":"https://schema.org","@type":"ProfessionalService","name":"FelixeWeb","url":"https://felixeweb.com/","email":"hello@felixeweb.com","founder":{"@type":"Person","name":"Felix"},"description":"A web and video studio: WordPress and WooCommerce stores in 7–10 days, apps, 2D and 3D AI video, book formatting and AI automation.","alternateName":["Felix Web","Felixe Web"],"sameAs":["https://www.instagram.com/felixeweb/","https://www.behance.net/felixeweb","https://www.threads.com/@felixeweb","https://medium.com/@felixeweb","https://www.quora.com/profile/Felix-O-46"],"areaServed":"Worldwide"}
 
 def faq_schema(items):
     return {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":re.sub('<[^>]+>','',q).replace('&amp;','&'),"acceptedAnswer":{"@type":"Answer","text":re.sub('<[^>]+>','',a).replace('&amp;','&')}} for q,a in items]}
@@ -620,7 +620,7 @@ web_body = phero(['<a href="/services/">Services</a>', 'Websites &amp; stores'],
    <h2 class="rv d1">Research peptide stores, <em>done right</em>.</h2>
    <p class="rv d2">Felix has built stores for research peptide brands in the US and Europe. These stores need more than a nice design, and every one gets:</p>
    <ul class="ticks rv d3"><li>A COA page for every batch, easy to search</li><li>Age gate and “research use only” notices</li><li>Clear specs layout on every product</li><li>A payment setup that works for the niche, including manual-payment checkout</li></ul>
-   <a class="btn btn-gold mag rv d4" href="{CAL}" target="_blank" rel="noopener">Talk about your store <span class="arr">→</span></a>
+   <div class="acts-row rv d4" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-gold mag" href="{CAL}" target="_blank" rel="noopener">Talk about your store <span class="arr">→</span></a><a class="btn btn-ghost mag" href="/peptide-store-websites/">Peptide store websites</a></div>
   </div>
  </div>
 </section>
@@ -860,6 +860,92 @@ tools_body = (phero(['Tools we use'], 'Tools we <em>use</em> and recommend.', 'T
   + faqs(tools_faq) + '\n'
   + cta('Want it set up <em>for you</em>?', 'Book a free 30-minute call. We’ll pick the right setup and handle the technical part, from hosting to automations.', 'SETUP'))
 pages['tools'] = page('Tools we use', 'tools', tools_body, [ORG, faq_schema(tools_faq)])
+
+# ---------------- NICHE: PEPTIDE STORE WEBSITES ----------------
+def feat_card(cat, h, p, d=''):
+    return f'<div class="tool rv{d}"><div class="cat">{cat}</div><h3 style="font-size:clamp(22px,2.2vw,28px)">{h}</h3><p>{p}</p></div>'
+
+pep_faq = [
+ ('How much does a research peptide website cost?', 'Research peptide stores start from $600. You get a fixed quote after a free 30-minute call, based on how many products you have and which features you need.'),
+ ('How long does it take to build a peptide store?', 'Most peptide stores go live in 7–10 days once we have your products, COAs and branding.'),
+ ('Do you write dosing or health content?', 'No. We build the website side only: store design, COA pages, age gate, research-use-only notices, product layouts and checkout. We don’t write dosing instructions or health claims.'),
+ ('What payment options work for a peptide store?', 'Many card processors refuse research peptide stores, so we set up a payment flow that suits the niche, including a manual-payment checkout where customers upload a receipt and the order waits until you approve it.'),
+ ('Can you redesign my existing peptide store?', 'Yes. We can rebuild or redesign your current WooCommerce store, keep your products and SEO, and add COA pages, an age gate and a better checkout.'),
+]
+pep_body = (phero(['<a href="/services/">Services</a>', 'Peptide store websites'], 'Research peptide websites, <em>done right</em>.',
+  'We design and build WooCommerce stores for research peptide brands: a COA for every batch, an age gate, research-use-only notices and a checkout that works for the niche. Most stores go live in 7–10 days, from $600.',
+  'PEPTIDE', '', ['WooCommerce', 'COA pages', 'Age gate', 'Manual-payment checkout'])
+ + '<section><div class="wrap">'
+ + head('What’s included', 'What every peptide store <em>needs</em>.', 'Built in from day one, not added later.')
+ + '<div class="tools-grid">'
+ + feat_card('Trust', 'A COA for every batch', 'A searchable Certificate of Analysis page, linked from each product, so buyers can check purity before they order.')
+ + feat_card('Compliance', 'Age gate and notices', 'An age gate on entry and clear “research use only” notices across the store.', ' d1')
+ + feat_card('Products', 'Clear product specs', 'A clean specs layout on every product page: size, purity, form and storage, easy to compare.')
+ + feat_card('Payments', 'A checkout that works', 'A payment setup suited to the niche, including manual-payment checkout with receipt upload and order approval.', ' d1')
+ + '</div></div></section>\n'
+ + f'''<section style="padding-top:0">
+ <div class="wrap">
+  {head('Recent stores', 'Peptide stores we’ve <em>built</em>.')}
+  <div class="work-grid" id="grid">{card('medwellresearchlabs.com')}{card('shopcitadellabs.com')}{card('elevatelabs.shop')}{card('zentraxwellness.com')}</div>
+  <div class="morelink rv"><a class="btn btn-ghost mag" href="/work/">See all work <span class="arr">→</span></a></div>
+ </div>
+</section>
+'''
+ + reviews_only(WR_WEB, 'Store owners, in their <em>own</em> words.') + '\n'
+ + '<section style="padding-top:0"><div class="wrap">'
+ + head('Guides', 'Read before you <em>build</em>.')
+ + '<div class="tools-grid">'
+ + '<a class="tool rv" href="/coa-page-peptide-website/"><div class="cat">Guide</div><h3 style="font-size:clamp(22px,2.2vw,28px)">What a COA page should include</h3><p>What buyers look for on a research peptide COA page, and how to lay it out.</p></a>'
+ + '<a class="tool rv d1" href="/peptide-store-payment-processor/"><div class="cat">Guide</div><h3 style="font-size:clamp(22px,2.2vw,28px)">Taking payments when processors say no</h3><p>Payment options that work for research peptide stores.</p></a>'
+ + '</div></div></section>\n'
+ + faqs(pep_faq) + '\n'
+ + cta('Let’s build your <em>peptide store</em>.', 'Book a free 30-minute call. We’ll look at your products, COAs and payments, and you’ll leave with a clear plan and a fixed quote.'))
+pages['peptide-store-websites'] = page('Peptide store websites', 'web-design', pep_body, [ORG, faq_schema(pep_faq)])
+
+# ---------------- NICHE: MED SPA WEBSITES ----------------
+spa_faq = [
+ ('How much does a med spa website cost?', 'WordPress websites start from $300. Booking, galleries and extra treatment pages are quoted after a free call, so you get a fixed price before we start.'),
+ ('Can I see a design before I pay?', 'Yes. Send us your current website or Instagram and we’ll mock up a new homepage in your branding for free, so you can see it before deciding.'),
+ ('Can you add online booking?', 'Yes. We can add the booking tool you already use, or set up a GoHighLevel booking calendar with reminders and missed-call text-back.'),
+ ('Will my site show up on Google for my treatments?', 'Each treatment gets its own page written for the searches your clients make, with your city, so Google understands what you offer and where.'),
+ ('Do I own the website?', 'Yes. The site, domain and content are yours. We hand over everything after launch.'),
+]
+spa_body = (phero(['<a href="/services/">Services</a>', 'Med spa websites'], 'Med spa websites that <em>book</em> clients.',
+  'We design websites for independent med spas: treatment pages, online booking, before-and-after galleries and fast mobile pages that turn visitors into booked appointments. Want to see it first? We’ll mock up your new homepage for free.',
+  'MEDSPA', '', ['Online booking', 'Treatment pages', 'Before & after', 'Mobile first'],
+  ctas='<a class="btn btn-gold mag" href="/contact/">Get my free mockup <span class="arr">→</span></a><a class="btn btn-ghost mag" href="' + CAL + '" target="_blank" rel="noopener">Book a free call</a>')
+ + '<section><div class="wrap">'
+ + head('What’s included', 'Everything a med spa site <em>needs</em>.', 'Designed around one goal: more booked appointments.')
+ + '<div class="tools-grid">'
+ + feat_card('Bookings', 'Online booking', 'Book now buttons on every page, connected to the booking tool you already use or a GoHighLevel calendar.')
+ + feat_card('Search', 'A page for every treatment', 'Separate pages for each treatment with your city, so clients searching nearby can find you.', ' d1')
+ + feat_card('Proof', 'Before & after galleries', 'Clean galleries for client results you have permission to share, plus your reviews.')
+ + feat_card('Speed', 'Fast on every phone', 'Most clients find you on their phone, so every page is built mobile first and loads fast.', ' d1')
+ + '</div></div></section>\n'
+ + f'''<section style="padding-top:0">
+ <div class="wrap">
+  {head('How it works', 'From mockup to <em>launch</em>.')}
+  <div class="tools-grid">
+   {feat_card('Step 1', 'Free homepage mockup', 'We design a new homepage in your branding so you can see the difference first.')}
+   {feat_card('Step 2', 'Free 30-minute call', 'We go through your treatments, booking setup and goals, and you get a fixed quote.', ' d1')}
+   {feat_card('Step 3', 'We build it', 'Your site is designed, written and tested on every screen before it goes live.')}
+   {feat_card('Step 4', 'Launch and hand-over', 'Your site goes live, and you own everything: site, domain and content.', ' d1')}
+  </div>
+ </div>
+</section>
+'''
+ + tool_note('All-in-one CRM', 'Never miss a <em>booking</em>.', 'GoHighLevel adds booking calendars, reminders and missed-call text-back, so every enquiry gets an answer. We can set it up for your spa.', 'gohighlevel', 'Try GoHighLevel')
+ + f'''<section style="padding-top:0">
+ <div class="wrap">
+  {head('Recent websites', 'Sites we’ve <em>launched</em>.')}
+  <div class="work-grid" id="grid">{card('medwellplus.com')}{card('velvetlenz.com')}{card('dermyslabs.fr')}{card('invite.sixandbloomco.com')}</div>
+  <div class="morelink rv"><a class="btn btn-ghost mag" href="/work/">See all work <span class="arr">→</span></a></div>
+ </div>
+</section>
+'''
+ + faqs(spa_faq) + '\n'
+ + cta('See your new site <em>first</em>.', 'Send us your website or Instagram and we’ll mock up your new homepage for free. No commitment.', 'MOCKUP'))
+pages['med-spa-websites'] = page('Med spa websites', 'web-design', spa_body, [ORG, faq_schema(spa_faq)])
 
 os.makedirs('out', exist_ok=True)
 for k, v in pages.items():
