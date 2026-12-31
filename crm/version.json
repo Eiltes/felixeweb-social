@@ -1,6 +1,6 @@
 {
- "version": "1.10.12",
- "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/1fc9ff16f4e6f509a4f4f32adaeac3164398ccee/crm/releases/felixeweb-crm-1.10.12.zip",
- "sha256": "f6fb303764051517d4592617356dd0a035233ac325a9d80cfbb9163a97aabe79",
- "notes": "Homepage schema links your Medium and Quora profiles; niche pages linked in the blog footer."
+ "version": "1.10.13",
+ "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/cd263173a52afd45d02a4a10169d6dede1d4bcc0/crm/releases/felixeweb-crm-1.10.13.zip",
+ "sha256": "2b559a94e97f857cc7befa3a06343d4f54628b309293d6afae3cdcf31217d294",
+ "notes": "The Happy New Year welcome now opens right after the loading coin, from 31 Dec to 7 Jan, once per visit."
 }
