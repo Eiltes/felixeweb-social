@@ -1,6 +1,6 @@
 {
- "version": "1.10.9",
- "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/be7dd2f3ac5d74edf626f6178b7809b395a87fce/crm/releases/felixeweb-crm-1.10.9.zip",
- "sha256": "0f9fabc33f0f95772c87f7211e2a8b898d3f25d93e011dbe14c14628ee210c0d",
- "notes": "Styles for the new Tools we use page and the Hostinger/GoHighLevel notes; Tools link in the footer of blog pages."
+ "version": "1.10.10",
+ "zip": "https://raw.githubusercontent.com/Eiltes/felixeweb-social/62acbf46666bec83e3d01ba70cb4561d7f6493ca/crm/releases/felixeweb-crm-1.10.10.zip",
+ "sha256": "b3a75a5bb50e2adf09821761d58ca0434e39efeae3c5643a182706bc247a4544",
+ "notes": "A one-time 'Welcome to 2027' animation with gold fireworks, shown to each visitor from 1 to 7 January."
 }
